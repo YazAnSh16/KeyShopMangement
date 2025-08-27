@@ -1,0 +1,17 @@
+C:\my codes\VsCommunity\KeysShop\KeysShop\bin\Debug\net8.0-windows\KeysShop.exe
+C:\my codes\VsCommunity\KeysShop\KeysShop\bin\Debug\net8.0-windows\KeysShop.deps.json
+C:\my codes\VsCommunity\KeysShop\KeysShop\bin\Debug\net8.0-windows\KeysShop.runtimeconfig.json
+C:\my codes\VsCommunity\KeysShop\KeysShop\bin\Debug\net8.0-windows\KeysShop.dll
+C:\my codes\VsCommunity\KeysShop\KeysShop\bin\Debug\net8.0-windows\KeysShop.pdb
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.Form1.resources
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.csproj.GenerateResource.cache
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.AssemblyInfoInputs.cache
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.AssemblyInfo.cs
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.csproj.CoreCompileInputs.cache
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.dll
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\refint\KeysShop.dll
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.pdb
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.genruntimeconfig.cache
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\ref\KeysShop.dll
+C:\my codes\VsCommunity\KeysShop\KeysShop\obj\Debug\net8.0-windows\KeysShop.Properties.Resources.resources
